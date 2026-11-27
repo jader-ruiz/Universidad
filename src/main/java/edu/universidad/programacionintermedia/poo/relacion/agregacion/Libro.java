@@ -1,5 +1,4 @@
-package edu.universidad.programacionintermedia.poo.asociacion;
-
+package edu.universidad.programacionintermedia.poo.relacion.agregacion;
 
 public class Libro {
     
@@ -56,14 +55,12 @@ public class Libro {
         }
     }
 
-    public boolean prestar(){
+    public void prestar(){
         if(disponible){
             setDisponible(false);
             System.out.println("Te prestamos el libro.");
-            return true;
         }else{
             System.out.println("El libro ya está prestado.");
-            return false;
         }
     }
 

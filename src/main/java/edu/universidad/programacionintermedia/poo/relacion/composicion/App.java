@@ -1,4 +1,4 @@
-package edu.universidad.programacionintermedia.poo.composicion;
+package edu.universidad.programacionintermedia.poo.relacion.composicion;
 
 public class App {
     static void main() {

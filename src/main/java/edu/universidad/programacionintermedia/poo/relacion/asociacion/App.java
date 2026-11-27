@@ -1,4 +1,4 @@
-package edu.universidad.programacionintermedia.poo.asociacion;
+package edu.universidad.programacionintermedia.poo.relacion.asociacion;
 
 
 public class App{

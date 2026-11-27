@@ -1,4 +1,4 @@
-package edu.universidad.programacionintermedia.poo.agregacion;
+package edu.universidad.programacionintermedia.poo.relacion.agregacion;
 
 public class App {
     public static void main(String[] args) throws Exception {

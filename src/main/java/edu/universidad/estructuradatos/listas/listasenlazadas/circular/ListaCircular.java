@@ -1,4 +1,4 @@
-package edu.universidad.estructuradatos.listasenlazadas.circular;
+package edu.universidad.estructuradatos.listas.listasenlazadas.circular;
 import java.util.*;
 
 public class ListaCircular {

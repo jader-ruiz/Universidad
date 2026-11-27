@@ -1,4 +1,4 @@
-package edu.universidad.estructuradatos.listasenlazadas;
+package edu.universidad.estructuradatos.listas.listasenlazadas;
 public class Nodo{
     int num;
     Nodo sig;

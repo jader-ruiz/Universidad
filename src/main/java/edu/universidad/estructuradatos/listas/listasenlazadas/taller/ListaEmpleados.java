@@ -1,4 +1,4 @@
-package edu.universidad.estructuradatos.listasenlazadas.taller;
+package edu.universidad.estructuradatos.listas.listasenlazadas.taller;
 
 import java.util.ArrayList;
 import java.util.List;

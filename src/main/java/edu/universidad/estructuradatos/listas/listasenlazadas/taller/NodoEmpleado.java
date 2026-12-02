@@ -1,4 +1,4 @@
-package edu.universidad.estructuradatos.listasenlazadas.taller;
+package edu.universidad.estructuradatos.listas.listasenlazadas.taller;
 
 public class NodoEmpleado {
     private Empleado dato;

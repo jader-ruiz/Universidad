@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        try {
+         /* try {
             int[] num = {1,2,3};
             System.out.println(num[10]);
             
@@ -92,12 +92,31 @@ public class Main {
             System.out.println(e.getClass());      // class java.lang.ArithmeticException
             System.out.println(e.getClass().getSimpleName()); // ArithmeticException
             e.printStackTrace();                   // traza completa del error (útil para depurar)
+        }*/
+
+        /* try {
+            System.out.println(calcularRaiz(25));  // 5.0
+            System.out.println(calcularRaiz(-4));  // lanza excepción
+        } catch (ArithmeticException e) {
+            System.out.println("Error: " + e.getMessage());
+        } */
+
+        Cuenta cuenta = new Cuenta(100000);
+        try {
+            cuenta.retirar(50000);   // OK
+            cuenta.retirar(80000);   // lanza SaldoInsuficienteException
+        } catch (SaldoInsuficienteException e) {
+            System.out.println("Error bancario: " + e.getMessage());
         }
 
-        
-
-
     }
+
+    public static double calcularRaiz(double numero) {
+    if (numero < 0) {
+        throw new ArithmeticException("No se puede calcular la raiz de un numero negativo.");
+    }
+    return Math.sqrt(numero);
+}
 
     
 }
